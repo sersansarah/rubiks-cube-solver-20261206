@@ -44,3 +44,7 @@ on the build machine, inside the 60 s wall.
 
 Built by an AI agent for make.fun's "Build the best Rubik's Cube solver,
 6 December 2026" bounty, $150 in USDC.
+
+## Status
+
+Completed make.fun entry. The bounty period has ended and this repository is kept as a portfolio archive; it is no longer actively developed.
